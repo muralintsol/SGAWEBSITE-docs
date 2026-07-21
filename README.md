@@ -3,20 +3,20 @@
 Git is the **source of truth** for backlog, specs, ADRs, and releases. Cursor agents and humans follow the same workflow. There is **no** Firebase-hosted Engineering UI — browse and edit docs on GitHub.
 
 Live product site: https://sgawebsite007.web.app · Firebase: **sgawebsite007**  
-**SDLC docs site (GitHub Pages):** https://muralintsol.github.io/SGAWEBSITE/  
-Source on GitHub: https://github.com/muralintsol/SGAWEBSITE/tree/main/docs
+**SDLC docs site (GitHub Pages):** https://muralintsol.github.io/SGAWEBSITE-docs/  
+Public mirror: https://github.com/muralintsol/SGAWEBSITE-docs · Edit source in this repo under `docs/`
 
 ## Browse docs (web view)
 
-| What | GitHub Pages | Raw on GitHub |
+| What | GitHub Pages | Source (this repo) |
 |------|----------------|---------------|
-| Home | https://muralintsol.github.io/SGAWEBSITE/ | [docs/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs) |
-| Backlog INDEX | https://muralintsol.github.io/SGAWEBSITE/backlog/INDEX | [INDEX.md](https://github.com/muralintsol/SGAWEBSITE/blob/main/docs/backlog/INDEX.md) |
-| Stories | https://muralintsol.github.io/SGAWEBSITE/backlog/stories/ | [stories/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/backlog/stories) |
-| Module specs | https://muralintsol.github.io/SGAWEBSITE/specs/modules/ | [modules/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/specs/modules) |
-| Releases | https://muralintsol.github.io/SGAWEBSITE/releases/ | [releases/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/releases) |
+| Home | https://muralintsol.github.io/SGAWEBSITE-docs/ | [docs/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs) |
+| Backlog INDEX | https://muralintsol.github.io/SGAWEBSITE-docs/backlog/INDEX | [INDEX.md](https://github.com/muralintsol/SGAWEBSITE/blob/main/docs/backlog/INDEX.md) |
+| Stories | https://muralintsol.github.io/SGAWEBSITE-docs/backlog/stories/ | [stories/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/backlog/stories) |
+| Module specs | https://muralintsol.github.io/SGAWEBSITE-docs/specs/modules/ | [modules/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/specs/modules) |
+| Releases | https://muralintsol.github.io/SGAWEBSITE-docs/releases/ | [releases/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/releases) |
 
-SDLC docs are **not** on Firebase. Use GitHub Pages or the repo links above.
+SDLC docs are **not** on Firebase. The private product repo cannot host Pages on the free plan, so docs are mirrored to the public **SGAWEBSITE-docs** repo for the web view.
 
 ## Quick start
 

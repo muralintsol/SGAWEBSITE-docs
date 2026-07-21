@@ -2,7 +2,7 @@
 
 **Spec-driven development** for Shri Gurukula Academy (SGA Website).
 
-Source of truth: git · Product site: [sgawebsite007.web.app](https://sgawebsite007.web.app) (no Engineering UI there)
+Source of truth: private repo `docs/` (mirrored here for Pages) · Product: [sgawebsite007.web.app](https://sgawebsite007.web.app)
 
 ## Start here
 

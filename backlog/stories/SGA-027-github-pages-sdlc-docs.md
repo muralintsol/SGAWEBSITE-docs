@@ -28,4 +28,9 @@ release: ""
 - [x] `docs/` configured for GitHub Pages (Jekyll)
 - [x] Landing page with links to backlog, specs, releases
 - [x] Docs README points to Pages URL
-- [x] Pages enabled from `main` / `docs`
+- [x] Public mirror repo `SGAWEBSITE-docs` + Pages (private repo cannot host Pages on free plan)
+- [x] CI mirrors `docs/` → Pages on push to `main`
+
+### Live URL
+
+https://muralintsol.github.io/SGAWEBSITE-docs/
