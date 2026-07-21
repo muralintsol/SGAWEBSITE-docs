@@ -2,9 +2,8 @@ title: SGA SDLC Docs
 description: Spec-driven backlog, specs, ADRs, and releases for SGA Website
 url: https://muralintsol.github.io
 baseurl: /SGAWEBSITE-docs
-remote_theme: pages-themes/primer@v0.2.0
+theme: jekyll-theme-primer
 plugins:
-  - jekyll-remote-theme
   - jekyll-relative-links
 relative_links:
   enabled: true
@@ -13,6 +12,7 @@ markdown: kramdown
 exclude:
   - Gemfile
   - Gemfile.lock
+  - .github
 defaults:
   - scope:
       path: ""
