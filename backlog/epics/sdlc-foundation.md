@@ -23,3 +23,4 @@ Replace random-order development with docs-first backlog, Cursor rules/skills, v
 | SGA-015 | Admin Engineering read-only portal | cancelled |
 | SGA-026 | Keep SDLC docs git-only (no Firebase Engineering UI) | done |
 | SGA-027 | GitHub Pages web view for SDLC docs | done |
+| SGA-028 | Local + GitHub SDLC manage site with progress | done |

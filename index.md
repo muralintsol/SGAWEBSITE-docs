@@ -8,12 +8,17 @@ Source of truth: private repo `docs/` (mirrored here for Pages) · Product: [sga
 
 | Page | Description |
 |------|-------------|
+| [**Manage board**]({{ site.baseurl }}/manage.html) | Filter stories · progress snapshot |
+| [Progress]({{ site.baseurl }}/progress) | Auto-generated status / phase tables |
+| [Process guide]({{ site.baseurl }}/process) | How to run SDLC day-to-day |
 | [Backlog INDEX]({{ site.baseurl }}/backlog/INDEX) | All stories `SGA-###` |
 | [Module specs]({{ site.baseurl }}/specs/modules/) | Living module docs |
 | [Releases]({{ site.baseurl }}/releases/) | Release notes |
 | [ADRs]({{ site.baseurl }}/adr/) | Architecture decisions |
 | [How SDLC works]({{ site.baseurl }}/README) | Full workflow guide |
 | [Templates]({{ site.baseurl }}/templates/) | Story / epic / spec templates |
+
+**Local:** `node scripts/serve-sdlc-docs.mjs` → http://127.0.0.1:4090/
 
 ## Epics
 

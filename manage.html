@@ -1,0 +1,237 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SGA SDLC — Manage</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a222c;
+      --text: #e7ecf1;
+      --muted: #9aa7b5;
+      --line: #2a3542;
+      --accent: #3d8bfd;
+      --ok: #3dd68c;
+      --warn: #f5a524;
+      --bad: #f31260;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: linear-gradient(160deg, #0f1419 0%, #15202b 50%, #101820 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      padding: 1.25rem 1.5rem 0.75rem;
+      border-bottom: 1px solid var(--line);
+      background: rgba(15, 20, 25, 0.85);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    header h1 { margin: 0 0 0.35rem; font-size: 1.35rem; letter-spacing: 0.02em; }
+    header p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    nav { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    nav a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 1.25rem 1.5rem 2.5rem; max-width: 1200px; margin: 0 auto; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+    .card .n { font-size: 1.6rem; font-weight: 700; }
+    .card .l { color: var(--muted); font-size: 0.8rem; margin-top: 0.2rem; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1rem;
+      align-items: end;
+    }
+    label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.75rem; color: var(--muted); }
+    input, select {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 0.45rem 0.6rem;
+      min-width: 140px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.7rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.88rem;
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; background: #121820; }
+    tr:hover td { background: rgba(61, 139, 253, 0.06); }
+    a { color: var(--accent); }
+    .pill {
+      display: inline-block;
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      border: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .pill.in_progress { color: var(--warn); border-color: #7a5a20; }
+    .pill.blocked { color: var(--bad); border-color: #7a2038; }
+    .pill.done { color: var(--ok); border-color: #1f6a48; }
+    .pill.dev, .pill.qa, .pill.uat, .pill.release { color: #9ec1ff; }
+    .err { color: var(--bad); padding: 1rem; }
+    .hint { color: var(--muted); font-size: 0.85rem; margin: 0.5rem 0 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SGA SDLC — Manage</h1>
+    <p>Process · docs · progress (git is source of truth)</p>
+    <nav>
+      <a href="{{ site.baseurl }}/">Home</a>
+      <a href="{{ site.baseurl }}/progress">Progress (markdown)</a>
+      <a href="{{ site.baseurl }}/process">Process guide</a>
+      <a href="{{ site.baseurl }}/backlog/INDEX">Backlog INDEX</a>
+      <a href="{{ site.baseurl }}/README">How SDLC works</a>
+      <a href="https://github.com/muralintsol/SGAWEBSITE/tree/main/docs" target="_blank" rel="noopener">Edit on GitHub</a>
+    </nav>
+  </header>
+  <main>
+    <div id="cards" class="cards"></div>
+    <p class="hint" id="meta">Loading…</p>
+    <div class="filters">
+      <label>Search<input id="q" type="search" placeholder="SGA-028, epic, title…" /></label>
+      <label>Status
+        <select id="status">
+          <option value="">All</option>
+          <option>backlog</option>
+          <option>in_progress</option>
+          <option>blocked</option>
+          <option>done</option>
+          <option>cancelled</option>
+        </select>
+      </label>
+      <label>Phase
+        <select id="phase">
+          <option value="">All</option>
+          <option>requirements</option>
+          <option>design</option>
+          <option>dev</option>
+          <option>qa</option>
+          <option>uat</option>
+          <option>release</option>
+          <option>ops</option>
+        </select>
+      </label>
+      <label>Epic<input id="epic" type="search" placeholder="sdlc-foundation" /></label>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Phase</th>
+          <th>Status</th>
+          <th>Priority</th>
+          <th>Epic</th>
+          <th>Updated</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <script>
+    const base = (document.body.dataset.baseurl || '{{ site.baseurl }}').replace(/\{\{.*\}\}/, '') || '';
+    const jsonUrl = base + '/assets/sdlc-progress.json';
+
+    function pill(kind, value) {
+      return '<span class="pill ' + kind + ' ' + value + '">' + value + '</span>';
+    }
+
+    function storyLink(s) {
+      const href = base + '/' + s.file.replace(/\.md$/, '');
+      return '<a href="' + href + '">' + s.id + '</a>';
+    }
+
+    function render(data) {
+      const t = data.totals;
+      document.getElementById('cards').innerHTML = [
+        ['Stories', t.stories],
+        ['Open', t.open],
+        ['In progress', t.in_progress],
+        ['Blocked', t.blocked],
+        ['Done', t.done],
+        ['Cancelled', t.cancelled],
+      ].map(([l, n]) => '<div class="card"><div class="n">' + n + '</div><div class="l">' + l + '</div></div>').join('');
+
+      document.getElementById('meta').textContent =
+        'Generated ' + data.generatedAt + ' · ' + data.stories.length + ' stories · filter below · edit story markdown in git to change progress';
+
+      const q = document.getElementById('q');
+      const status = document.getElementById('status');
+      const phase = document.getElementById('phase');
+      const epic = document.getElementById('epic');
+      const rows = document.getElementById('rows');
+
+      function apply() {
+        const qq = q.value.trim().toLowerCase();
+        const filtered = data.stories.filter((s) => {
+          if (status.value && s.status !== status.value) return false;
+          if (phase.value && s.phase !== phase.value) return false;
+          if (epic.value && !String(s.epic).toLowerCase().includes(epic.value.toLowerCase())) return false;
+          if (!qq) return true;
+          return [s.id, s.title, s.epic, s.module, s.owner].join(' ').toLowerCase().includes(qq);
+        });
+        rows.innerHTML = filtered.map((s) =>
+          '<tr>' +
+          '<td>' + storyLink(s) + '</td>' +
+          '<td>' + s.title + '</td>' +
+          '<td>' + pill('phase', s.phase) + '</td>' +
+          '<td>' + pill('status', s.status) + '</td>' +
+          '<td>' + (s.priority || '') + '</td>' +
+          '<td>' + s.epic + '</td>' +
+          '<td>' + (s.updated || '') + '</td>' +
+          '</tr>'
+        ).join('') || '<tr><td colspan="7">No matching stories</td></tr>';
+      }
+
+      [q, status, phase, epic].forEach((el) => el.addEventListener('input', apply));
+      apply();
+    }
+
+    fetch(jsonUrl)
+      .then((r) => {
+        if (!r.ok) throw new Error('Could not load ' + jsonUrl);
+        return r.json();
+      })
+      .then(render)
+      .catch((e) => {
+        document.getElementById('meta').innerHTML =
+          '<span class="err">' + e.message + ' — run <code>node scripts/build-sdlc-progress.mjs</code></span>';
+      });
+  </script>
+</body>
+</html>

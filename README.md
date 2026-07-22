@@ -11,6 +11,9 @@ Public mirror: https://github.com/muralintsol/SGAWEBSITE-docs · Edit source in 
 | What | GitHub Pages | Source (this repo) |
 |------|----------------|---------------|
 | Home | https://muralintsol.github.io/SGAWEBSITE-docs/ | [docs/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs) |
+| **Manage board** | https://muralintsol.github.io/SGAWEBSITE-docs/manage.html | [manage.html](manage.html) |
+| Progress | https://muralintsol.github.io/SGAWEBSITE-docs/progress | [progress.md](progress.md) |
+| Process | https://muralintsol.github.io/SGAWEBSITE-docs/process | [process.md](process.md) |
 | Backlog INDEX | https://muralintsol.github.io/SGAWEBSITE-docs/backlog/INDEX | [INDEX.md](https://github.com/muralintsol/SGAWEBSITE/blob/main/docs/backlog/INDEX.md) |
 | Stories | https://muralintsol.github.io/SGAWEBSITE-docs/backlog/stories/ | [stories/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/backlog/stories) |
 | Module specs | https://muralintsol.github.io/SGAWEBSITE-docs/specs/modules/ | [modules/](https://github.com/muralintsol/SGAWEBSITE/tree/main/docs/specs/modules) |
@@ -18,13 +21,27 @@ Public mirror: https://github.com/muralintsol/SGAWEBSITE-docs · Edit source in 
 
 SDLC docs are **not** on Firebase. The private product repo cannot host Pages on the free plan, so docs are mirrored to the public **SGAWEBSITE-docs** repo for the web view.
 
+## Local SDLC site
+
+```bash
+node scripts/serve-sdlc-docs.mjs
+```
+
+→ http://127.0.0.1:4090/ (manage board). Rebuild progress only:
+
+```bash
+node scripts/build-sdlc-progress.mjs
+node scripts/validate-stories.mjs
+```
+
 ## Quick start
 
-1. Pick the next story from [backlog/INDEX.md](backlog/INDEX.md) (or the GitHub link above).
-2. Read the linked **module spec** under [specs/modules/](specs/modules/).
-3. Implement against acceptance criteria; reference `SGA-###` in commits.
-4. Update the story frontmatter (`phase`, `status`) as you pass each gate.
-5. Deploy the **product** site only per [DEPLOYMENT.md](../DEPLOYMENT.md) — never publish SDLC docs as a Firebase app.
+1. Open [manage.html](manage.html) / [progress.md](progress.md) (or the Pages links above).
+2. Pick the next story from [backlog/INDEX.md](backlog/INDEX.md).
+3. Read the linked **module spec** under [specs/modules/](specs/modules/).
+4. Implement against acceptance criteria; reference `SGA-###` in commits.
+5. Update the story frontmatter (`phase`, `status`) as you pass each gate; rebuild progress.
+6. Deploy the **product** site only per [DEPLOYMENT.md](../DEPLOYMENT.md) — never publish SDLC docs as a Firebase app.
 
 ## Mandatory workflow
 
