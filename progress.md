@@ -39,8 +39,8 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | dev | 0 |
 | qa | 0 |
 | uat | 0 |
-| release | 5 |
-| ops | 25 |
+| release | 0 |
+| ops | 30 |
 
 ## Active now
 
@@ -83,11 +83,11 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | [SGA-023]({{ site.baseurl }}/backlog/stories/SGA-023-onboard-principal-oversight) | Onboard principal oversight as-built | ops | done | medium | campus-operations |
 | [SGA-024]({{ site.baseurl }}/backlog/stories/SGA-024-onboard-public-site) | Onboard public marketing site as-built | ops | done | low | public-and-mobile |
 | [SGA-025]({{ site.baseurl }}/backlog/stories/SGA-025-onboard-android-apps) | Onboard Android apps as-built | ops | done | medium | public-and-mobile |
-| [SGA-026]({{ site.baseurl }}/backlog/stories/SGA-026-sdlc-docs-git-only) | Keep SDLC docs git-only remove Engineering from hosting | release | done | high | sdlc-foundation |
-| [SGA-027]({{ site.baseurl }}/backlog/stories/SGA-027-github-pages-sdlc-docs) | GitHub Pages web view for SDLC docs | release | done | high | sdlc-foundation |
-| [SGA-028]({{ site.baseurl }}/backlog/stories/SGA-028-sdlc-manage-site-progress) | Local and GitHub SDLC manage site with progress board | release | done | high | sdlc-foundation |
-| [SGA-029]({{ site.baseurl }}/backlog/stories/SGA-029-production-review-hotfix) | Production review hotfix for fees, portal rules, and account labels | release | done | high | admin-platform |
-| [SGA-030]({{ site.baseurl }}/backlog/stories/SGA-030-functions-node24-runtime) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | release | done | high | admin-platform |
+| [SGA-026]({{ site.baseurl }}/backlog/stories/SGA-026-sdlc-docs-git-only) | Keep SDLC docs git-only remove Engineering from hosting | ops | done | high | sdlc-foundation |
+| [SGA-027]({{ site.baseurl }}/backlog/stories/SGA-027-github-pages-sdlc-docs) | GitHub Pages web view for SDLC docs | ops | done | high | sdlc-foundation |
+| [SGA-028]({{ site.baseurl }}/backlog/stories/SGA-028-sdlc-manage-site-progress) | Local and GitHub SDLC manage site with progress board | ops | done | high | sdlc-foundation |
+| [SGA-029]({{ site.baseurl }}/backlog/stories/SGA-029-production-review-hotfix) | Production review hotfix for fees, portal rules, and account labels | ops | done | high | admin-platform |
+| [SGA-030]({{ site.baseurl }}/backlog/stories/SGA-030-functions-node24-runtime) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | ops | done | high | admin-platform |
 
 ## Edit progress
 

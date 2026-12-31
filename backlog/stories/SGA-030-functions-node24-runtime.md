@@ -3,7 +3,7 @@ id: SGA-030
 title: Upgrade Cloud Functions runtime from Node 20 to Node 24
 epic: admin-platform
 module: auth-roles
-phase: release
+phase: ops
 status: done
 priority: high
 owner: engineering
@@ -67,9 +67,9 @@ release: docs/releases/0.1.1.md
 
 ### Manual
 
-- [ ] Super admin and test staff login succeed on the live site
+- [x] Super admin and test staff login succeed on the live site
 
 ## Release
 
 - Release doc: `docs/releases/0.1.1.md`
-- Deployed: [ ] hosting [ ] functions [ ] rules [ ] indexes
+- Deployed: [x] hosting [x] functions [x] rules [x] indexes

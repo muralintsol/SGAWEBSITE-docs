@@ -21,8 +21,8 @@
     "dev": 0,
     "qa": 0,
     "uat": 0,
-    "release": 5,
-    "ops": 25
+    "release": 0,
+    "ops": 30
   },
   "stories": [
     {
@@ -330,11 +330,11 @@
       "title": "Keep SDLC docs git-only remove Engineering from hosting",
       "epic": "sdlc-foundation",
       "module": "sdlc",
-      "phase": "release",
+      "phase": "ops",
       "status": "done",
       "priority": "high",
       "owner": "engineering",
-      "updated": "2026-07-21",
+      "updated": "2026-12-31",
       "file": "backlog/stories/SGA-026-sdlc-docs-git-only.md"
     },
     {
@@ -342,11 +342,11 @@
       "title": "GitHub Pages web view for SDLC docs",
       "epic": "sdlc-foundation",
       "module": "sdlc",
-      "phase": "release",
+      "phase": "ops",
       "status": "done",
       "priority": "high",
       "owner": "engineering",
-      "updated": "2026-07-21",
+      "updated": "2026-12-31",
       "file": "backlog/stories/SGA-027-github-pages-sdlc-docs.md"
     },
     {
@@ -354,11 +354,11 @@
       "title": "Local and GitHub SDLC manage site with progress board",
       "epic": "sdlc-foundation",
       "module": "sdlc",
-      "phase": "release",
+      "phase": "ops",
       "status": "done",
       "priority": "high",
       "owner": "engineering",
-      "updated": "2026-07-22",
+      "updated": "2026-12-31",
       "file": "backlog/stories/SGA-028-sdlc-manage-site-progress.md"
     },
     {
@@ -366,7 +366,7 @@
       "title": "Production review hotfix for fees, portal rules, and account labels",
       "epic": "admin-platform",
       "module": "firestore-security",
-      "phase": "release",
+      "phase": "ops",
       "status": "done",
       "priority": "high",
       "owner": "engineering",
@@ -378,7 +378,7 @@
       "title": "Upgrade Cloud Functions runtime from Node 20 to Node 24",
       "epic": "admin-platform",
       "module": "auth-roles",
-      "phase": "release",
+      "phase": "ops",
       "status": "done",
       "priority": "high",
       "owner": "engineering",

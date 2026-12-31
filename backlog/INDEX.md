@@ -29,11 +29,11 @@ Master list of stories. Keep in sync with files under [stories/](stories/). Run 
 | [SGA-023](stories/SGA-023-onboard-principal-oversight.md) | Onboard principal oversight as-built | campus-operations | principal-oversight | ops | done | medium |
 | [SGA-024](stories/SGA-024-onboard-public-site.md) | Onboard public marketing site as-built | public-and-mobile | public-site | ops | done | low |
 | [SGA-025](stories/SGA-025-onboard-android-apps.md) | Onboard Android apps as-built | public-and-mobile | android-apps | ops | done | medium |
-| [SGA-026](stories/SGA-026-sdlc-docs-git-only.md) | Keep SDLC docs git-only remove Engineering from hosting | sdlc-foundation | sdlc | release | done | high |
-| [SGA-027](stories/SGA-027-github-pages-sdlc-docs.md) | GitHub Pages web view for SDLC docs | sdlc-foundation | sdlc | release | done | high |
-| [SGA-028](stories/SGA-028-sdlc-manage-site-progress.md) | Local and GitHub SDLC manage site with progress board | sdlc-foundation | sdlc | release | done | high |
-| [SGA-029](stories/SGA-029-production-review-hotfix.md) | Production review hotfix for fees, portal rules, and account labels | admin-platform | firestore-security | release | done | high |
-| [SGA-030](stories/SGA-030-functions-node24-runtime.md) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | admin-platform | auth-roles | release | done | high |
+| [SGA-026](stories/SGA-026-sdlc-docs-git-only.md) | Keep SDLC docs git-only remove Engineering from hosting | sdlc-foundation | sdlc | ops | done | high |
+| [SGA-027](stories/SGA-027-github-pages-sdlc-docs.md) | GitHub Pages web view for SDLC docs | sdlc-foundation | sdlc | ops | done | high |
+| [SGA-028](stories/SGA-028-sdlc-manage-site-progress.md) | Local and GitHub SDLC manage site with progress board | sdlc-foundation | sdlc | ops | done | high |
+| [SGA-029](stories/SGA-029-production-review-hotfix.md) | Production review hotfix for fees, portal rules, and account labels | admin-platform | firestore-security | ops | done | high |
+| [SGA-030](stories/SGA-030-functions-node24-runtime.md) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | admin-platform | auth-roles | ops | done | high |
 
 ## Epics
 

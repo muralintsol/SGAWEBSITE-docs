@@ -3,12 +3,12 @@ id: SGA-026
 title: Keep SDLC docs git-only remove Engineering from hosting
 epic: sdlc-foundation
 module: sdlc
-phase: release
+phase: ops
 status: done
 priority: high
 owner: engineering
 created: 2026-07-21
-updated: 2026-07-21
+updated: 2026-12-31
 specs: []
 adrs:
   - docs/adr/ADR-001-docs-first-sdlc.md

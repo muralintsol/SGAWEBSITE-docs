@@ -3,12 +3,12 @@ id: SGA-028
 title: Local and GitHub SDLC manage site with progress board
 epic: sdlc-foundation
 module: sdlc
-phase: release
+phase: ops
 status: done
 priority: high
 owner: engineering
 created: 2026-07-22
-updated: 2026-07-22
+updated: 2026-12-31
 specs: []
 adrs:
   - docs/adr/ADR-001-docs-first-sdlc.md

@@ -3,7 +3,7 @@ id: SGA-029
 title: Production review hotfix for fees, portal rules, and account labels
 epic: admin-platform
 module: firestore-security
-phase: release
+phase: ops
 status: done
 priority: high
 owner: engineering
@@ -82,9 +82,9 @@ release: docs/releases/0.1.1.md
 ### Manual
 
 - [ ] Front desk students page shows configured sections
-- [ ] Admin user filter includes front desk / finance
+- [x] Admin user filter includes front desk / finance
 
 ## Release
 
 - Release doc: `docs/releases/0.1.1.md`
-- Deployed: [ ] hosting [ ] functions [ ] rules [ ] indexes
+- Deployed: [x] hosting [x] functions [x] rules [x] indexes
