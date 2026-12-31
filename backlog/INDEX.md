@@ -33,6 +33,7 @@ Master list of stories. Keep in sync with files under [stories/](stories/). Run 
 | [SGA-027](stories/SGA-027-github-pages-sdlc-docs.md) | GitHub Pages web view for SDLC docs | sdlc-foundation | sdlc | release | done | high |
 | [SGA-028](stories/SGA-028-sdlc-manage-site-progress.md) | Local and GitHub SDLC manage site with progress board | sdlc-foundation | sdlc | release | done | high |
 | [SGA-029](stories/SGA-029-production-review-hotfix.md) | Production review hotfix for fees, portal rules, and account labels | admin-platform | firestore-security | release | done | high |
+| [SGA-030](stories/SGA-030-functions-node24-runtime.md) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | admin-platform | auth-roles | release | done | high |
 
 ## Epics
 

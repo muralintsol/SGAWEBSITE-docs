@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-31",
   "totals": {
-    "stories": 29,
+    "stories": 30,
     "open": 0,
-    "done": 28,
+    "done": 29,
     "cancelled": 1,
     "in_progress": 0,
     "blocked": 0
@@ -12,7 +12,7 @@
     "backlog": 0,
     "in_progress": 0,
     "blocked": 0,
-    "done": 28,
+    "done": 29,
     "cancelled": 1
   },
   "byPhase": {
@@ -21,7 +21,7 @@
     "dev": 0,
     "qa": 0,
     "uat": 0,
-    "release": 4,
+    "release": 5,
     "ops": 25
   },
   "stories": [
@@ -372,6 +372,18 @@
       "owner": "engineering",
       "updated": "2026-12-31",
       "file": "backlog/stories/SGA-029-production-review-hotfix.md"
+    },
+    {
+      "id": "SGA-030",
+      "title": "Upgrade Cloud Functions runtime from Node 20 to Node 24",
+      "epic": "admin-platform",
+      "module": "auth-roles",
+      "phase": "release",
+      "status": "done",
+      "priority": "high",
+      "owner": "engineering",
+      "updated": "2026-12-31",
+      "file": "backlog/stories/SGA-030-functions-node24-runtime.md"
     }
   ]
 }

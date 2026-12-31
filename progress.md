@@ -13,11 +13,11 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 
 | Metric | Count |
 |--------|------:|
-| Total stories | 29 |
+| Total stories | 30 |
 | Open (not done/cancelled) | 0 |
 | In progress | 0 |
 | Blocked | 0 |
-| Done | 28 |
+| Done | 29 |
 | Cancelled | 1 |
 
 ### By status
@@ -27,7 +27,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | backlog | 0 |
 | in_progress | 0 |
 | blocked | 0 |
-| done | 28 |
+| done | 29 |
 | cancelled | 1 |
 
 ### By phase
@@ -39,7 +39,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | dev | 0 |
 | qa | 0 |
 | uat | 0 |
-| release | 4 |
+| release | 5 |
 | ops | 25 |
 
 ## Active now
@@ -87,6 +87,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | [SGA-027]({{ site.baseurl }}/backlog/stories/SGA-027-github-pages-sdlc-docs) | GitHub Pages web view for SDLC docs | release | done | high | sdlc-foundation |
 | [SGA-028]({{ site.baseurl }}/backlog/stories/SGA-028-sdlc-manage-site-progress) | Local and GitHub SDLC manage site with progress board | release | done | high | sdlc-foundation |
 | [SGA-029]({{ site.baseurl }}/backlog/stories/SGA-029-production-review-hotfix) | Production review hotfix for fees, portal rules, and account labels | release | done | high | admin-platform |
+| [SGA-030]({{ site.baseurl }}/backlog/stories/SGA-030-functions-node24-runtime) | Upgrade Cloud Functions runtime from Node 20 to Node 24 | release | done | high | admin-platform |
 
 ## Edit progress
 
