@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-07-22",
+  "generatedAt": "2026-12-31",
   "totals": {
-    "stories": 28,
+    "stories": 29,
     "open": 0,
-    "done": 27,
+    "done": 28,
     "cancelled": 1,
     "in_progress": 0,
     "blocked": 0
@@ -12,7 +12,7 @@
     "backlog": 0,
     "in_progress": 0,
     "blocked": 0,
-    "done": 27,
+    "done": 28,
     "cancelled": 1
   },
   "byPhase": {
@@ -21,7 +21,7 @@
     "dev": 0,
     "qa": 0,
     "uat": 0,
-    "release": 3,
+    "release": 4,
     "ops": 25
   },
   "stories": [
@@ -360,6 +360,18 @@
       "owner": "engineering",
       "updated": "2026-07-22",
       "file": "backlog/stories/SGA-028-sdlc-manage-site-progress.md"
+    },
+    {
+      "id": "SGA-029",
+      "title": "Production review hotfix for fees, portal rules, and account labels",
+      "epic": "admin-platform",
+      "module": "firestore-security",
+      "phase": "release",
+      "status": "done",
+      "priority": "high",
+      "owner": "engineering",
+      "updated": "2026-12-31",
+      "file": "backlog/stories/SGA-029-production-review-hotfix.md"
     }
   ]
 }

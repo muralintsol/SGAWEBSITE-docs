@@ -39,8 +39,9 @@ Fee heads (tuition, hostel, transport, lab, books), invoice generation, payment 
 
 ## Integrations
 
-- Callable `createRazorpayOrder`
-- Webhook: `razorpayWebhook` (Cloud Functions)
+- Callable `createRazorpayOrder` (parent/student limited to linked `studentId`)
+- Callable `confirmRazorpayPayment` — finance/admin only
+- Webhook: `razorpayWebhook` requires `RAZORPAY_WEBHOOK_SECRET` HMAC unless `ALLOW_UNSIGNED_RAZORPAY_WEBHOOK=true` (tests only)
 
 ## Related
 

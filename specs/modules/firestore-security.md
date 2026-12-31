@@ -28,6 +28,10 @@ Keep multi-campus teacher data private: own plans on get; own revision/MCQ write
 | `revisionSessions` | list/get (workspace) | create/update if `teacherUid == uid` + campus |
 | `mcqSessions` | list | create if own uid + campus; delete own |
 | `teachers/{id}` | own doc | update only `chapterAllotments`, `updatedAt` |
+| `campusConfig/{slug}` | front desk + assigned teachers | admin write |
+| `homeworkAssignments` | portal: own campus/class/section | functions only |
+| `homeworkSubmissions` | portal: own `studentId` | functions only |
+| `circulars` | portal: matching campus/class/section | functions only |
 
 Helpers: `teacherPhoneDocId()`, `teacherHasCampus()`, `ownsPlan()`.
 

@@ -5,7 +5,7 @@ layout: default
 
 # SDLC progress
 
-Auto-generated from story frontmatter on **2026-07-22**. Re-run: `node scripts/build-sdlc-progress.mjs`
+Auto-generated from story frontmatter on **2026-12-31**. Re-run: `node scripts/build-sdlc-progress.mjs`
 
 Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Process guide: [How we manage SDLC]({{ site.baseurl }}/process)
 
@@ -13,11 +13,11 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 
 | Metric | Count |
 |--------|------:|
-| Total stories | 28 |
+| Total stories | 29 |
 | Open (not done/cancelled) | 0 |
 | In progress | 0 |
 | Blocked | 0 |
-| Done | 27 |
+| Done | 28 |
 | Cancelled | 1 |
 
 ### By status
@@ -27,7 +27,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | backlog | 0 |
 | in_progress | 0 |
 | blocked | 0 |
-| done | 27 |
+| done | 28 |
 | cancelled | 1 |
 
 ### By phase
@@ -39,7 +39,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | dev | 0 |
 | qa | 0 |
 | uat | 0 |
-| release | 3 |
+| release | 4 |
 | ops | 25 |
 
 ## Active now
@@ -86,6 +86,7 @@ Interactive board (filters): [Manage board]({{ site.baseurl }}/manage.html) | Pr
 | [SGA-026]({{ site.baseurl }}/backlog/stories/SGA-026-sdlc-docs-git-only) | Keep SDLC docs git-only remove Engineering from hosting | release | done | high | sdlc-foundation |
 | [SGA-027]({{ site.baseurl }}/backlog/stories/SGA-027-github-pages-sdlc-docs) | GitHub Pages web view for SDLC docs | release | done | high | sdlc-foundation |
 | [SGA-028]({{ site.baseurl }}/backlog/stories/SGA-028-sdlc-manage-site-progress) | Local and GitHub SDLC manage site with progress board | release | done | high | sdlc-foundation |
+| [SGA-029]({{ site.baseurl }}/backlog/stories/SGA-029-production-review-hotfix) | Production review hotfix for fees, portal rules, and account labels | release | done | high | admin-platform |
 
 ## Edit progress
 
